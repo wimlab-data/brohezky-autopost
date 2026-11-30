@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OAuth callback — brohezky-autopost</title>
+<style>
+body{margin:0;padding:48px 20px;background:#140F26;color:#F7F5FB;font-family:system-ui,Arial,sans-serif;line-height:1.65}
+main{max-width:720px;margin:auto}h1{letter-spacing:-.03em}code{background:#221942;padding:12px;border-radius:8px;display:block;word-break:break-all}
+</style>
+</head>
+<body><main>
+<h1>Authorization diterima</h1>
+<p>Salin <code>code</code> di bawah, lalu tukarkan menjadi access token.</p>
+<code id="code">(tidak ada code di URL)</code>
+<script>
+const p = new URLSearchParams(location.search);
+document.getElementById('code').textContent = p.get('code') || p.get('error') || '(tidak ada code di URL)';
+</script>
+</main></body>
+</html>
